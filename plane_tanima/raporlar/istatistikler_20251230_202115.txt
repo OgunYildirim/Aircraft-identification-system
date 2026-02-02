@@ -1,0 +1,38 @@
+============================================================
+           UÇAK TESPİT SİSTEMİ - ANALİZ RAPORU
+============================================================
+
+📹 VİDEO BİLGİLERİ
+------------------------------------------------------------
+Video Adı          : Phuket International Airport _ Plane Spotting _ 49 Planes In 21min - Kopya.mp4
+Analiz Başlangıç   : 2025-12-30 20:21:04
+Analiz Bitiş       : 2025-12-30 20:21:15
+Toplam Süre        : 0:10 dakika
+
+📊 GENEL İSTATİSTİKLER
+------------------------------------------------------------
+Toplam Frame Sayısı        : 714
+Tespit İçeren Frame        : 534 (%74.8)
+Toplam Uçak Tespiti        : 844
+Frame Başına Ort. Tespit   : 1.18
+
+🎯 PERFORMANS METRİKLERİ
+------------------------------------------------------------
+Ortalama FPS               : 108.3
+Ortalama İşlem Süresi      : 12.7 ms
+Ortalama Güven Skoru       : %71.45
+En Yüksek Güven Skoru      : %94.22
+
+🏆 ÖZEL İSTATİSTİKLER
+------------------------------------------------------------
+En Fazla Uçak              : 3 adet (Frame 117)
+
+📏 MESAFE DAĞILIMI
+------------------------------------------------------------
+Yakın Mesafe Tespitler     : 828 (%98.1)
+Orta Mesafe Tespitler      : 16 (%1.9)
+Uzak Mesafe Tespitler      : 0 (%0.0)
+
+============================================================
+Rapor Oluşturma Zamanı: 2025-12-30 20:21:15
+============================================================
